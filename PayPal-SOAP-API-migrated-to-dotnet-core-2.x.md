@@ -1,0 +1,1 @@
+Hey this is a starting page for PayPal SOAP API migrated to dotnet core 2
